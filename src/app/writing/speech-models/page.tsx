@@ -3,17 +3,17 @@ import Link from "next/link";
 export default function SpeechModels() {
   return (
     <div className="min-h-screen flex flex-col">
-      <header className="w-full max-w-2xl mx-auto px-6 pt-12 pb-4">
+      <header className="w-full max-w-5xl mx-auto px-6 pt-12 pb-4">
         <Link href="/" className="text-[13px]">
           &larr; Back
         </Link>
       </header>
 
-      <div className="w-full max-w-2xl mx-auto px-6">
+      <div className="w-full max-w-5xl mx-auto px-6">
         <hr className="border-t" style={{ borderColor: "var(--border)" }} />
       </div>
 
-      <main className="w-full max-w-2xl mx-auto px-6 py-10 flex-1">
+      <main className="w-full max-w-5xl mx-auto px-6 py-10 flex-1">
         <span className="text-[12px]" style={{ color: "var(--muted)" }}>
           April 2026
         </span>
@@ -74,7 +74,7 @@ export default function SpeechModels() {
         </div>
       </main>
 
-      <footer className="w-full max-w-2xl mx-auto px-6 py-8">
+      <footer className="w-full max-w-5xl mx-auto px-6 py-8">
         <hr className="border-t mb-6" style={{ borderColor: "var(--border)" }} />
         <p className="text-[12px]" style={{ color: "var(--muted)" }}>
           Jashwanth Pedapudi

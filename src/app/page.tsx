@@ -41,6 +41,13 @@ export default function Home() {
           <div className="space-y-8">
             <Article
               date="Apr 2026"
+              title="Building a Voice AI Agent From Scratch"
+              preview="What it takes to go from an open-source speech model to a production voice agent. Deployed Nemotron on Baseten, wired into LiveKit, then built 7000 lines of streaming runtime to make it actually work."
+              href="/writing/voice-agent-journey"
+            />
+
+            <Article
+              date="Apr 2026"
               title="Profiling a Production Streaming ASR Pipeline"
               preview="We were optimizing our streaming RNN-T server for latency. Profiling revealed where the time actually went — and where custom Triton kernels helped, where they didn't."
               href="/writing/profiling"
@@ -62,8 +69,8 @@ export default function Home() {
 
             <Article
               date="Dec 2025"
-              title="Horizon Events — VR Experiences at Meta"
-              preview="Developed core features for the Horizon VR game engine powering immersive concert experiences for up to 1,000 concurrent users. Worked on the C++ rendering engine and TypeScript orchestration layer."
+              title="Horizon Events in Meta Quest"
+              preview="Built the Events Arena from scratch, a 0-to-1 immersive VR venue launched by Zuckerberg at Connect 2025. First-of-its-kind live 3D event experience for up to 1,000 people on Quest, with stereo video, spatial audio, and stadium-scale presence."
               href="/writing/horizon-events"
             />
 
